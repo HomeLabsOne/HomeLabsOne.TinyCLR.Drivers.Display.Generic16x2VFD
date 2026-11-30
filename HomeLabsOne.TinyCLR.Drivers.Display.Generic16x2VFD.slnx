@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/docs/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="App/HomeLabsOne.TinyCLR.Drivers.Display.Generic16x2VFD.App.csproj" Id="e65ce240-c284-4d34-b83a-b1ca2bedf2b0">
+    <Deploy />
+  </Project>
+  <Project Path="HomeLabsOne.TinyCLR.Drivers.Display.Generic16x2VFD.csproj" Id="7861ae81-0d37-bbda-7a2a-3706fa48469e" />
+</Solution>
