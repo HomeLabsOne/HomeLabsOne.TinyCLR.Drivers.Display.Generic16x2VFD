@@ -394,7 +394,7 @@ namespace HomeLabsOne.TinyCLR.Drivers.Display
 				case 'ö': return 0x7C;
 				case 'ü': return 0x7D;
 				case 'ß': return 0x7E;
-				default: return ( byte )value;
+				default: return value <= 0xFF ? ( byte )value : ( byte )'?';
 			}
 		}
 
