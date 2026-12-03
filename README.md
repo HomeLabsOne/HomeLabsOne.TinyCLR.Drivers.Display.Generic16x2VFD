@@ -4,7 +4,7 @@ A GPIO-based driver for compatible 16x2 vacuum fluorescent displays (VFDs) runni
 
 ## Requirements
 
-- .NET and TinyCLR OS 3.0.2.3000
+- .NET and TinyCLR OS 3.0.4.1000
 - A compatible 16x2 VFD
 - Four available GPIO pins for clock, data, chip select, and reset
 
@@ -36,4 +36,4 @@ Use `SetLine1`, `SetLine2`, or `SetLines` to update the text. Text longer than 1
 
 ## TinyCLR OS
 
-Designed for embedded development using .NET and TinyCLR OS 3.0.2.3000.
+Designed for embedded development using .NET and TinyCLR OS 3.0.4.1000.
